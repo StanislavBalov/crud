@@ -1,0 +1,14 @@
+.title {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.title__refresh-btn {
+  width: 30px;
+  border: 1px solid black;
+  border-radius: 50%;
+  padding: 5px;
+
+  cursor: pointer;
+}

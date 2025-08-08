@@ -1,0 +1,19 @@
+.note-item {
+  position: relative;
+  padding: 10px;
+  border: 2px solid #000;
+}
+
+.note-item__remove-btn {
+  position: absolute;
+  top: 0;
+  right: 0;
+  transform: translate(50%, -50%);
+  padding: 5px;
+
+  border: 2px solid #000;
+  border-radius: 50%;
+
+  background-color: #fff;
+  cursor: pointer;
+}

@@ -1,0 +1,7 @@
+.note-list {
+  display: grid;
+  grid-template-columns: repeat(3, 3fr);
+  gap: 50px;
+  justify-content: start;
+  padding-left: 0;
+}
